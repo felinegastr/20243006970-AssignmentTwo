@@ -1,18 +1,132 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@android:color/white"
-    android:orientation="vertical">
+    android:fillViewport="true">
 
-    <ImageView
-        style="@style/GameWordmark"
-        android:layout_height="72dp" />
-
-    <TextView
-        android:id="@+id/tv_playerscore"
-        style="@style/GameHeadline"
+    <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="72dp"
-        android:gravity="center" />
-</LinearLayout>
+        android:layout_height="wrap_content"
+        android:focusableInTouchMode="true"
+        android:orientation="vertical">
+
+        <ImageView style="@style/GameWordmark" />
+
+        <TextView
+            android:id="@+id/tv_playerscore"
+            style="@style/GameHeadline"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:gravity="bottom|center_horizontal"
+            tools:text="Score: 2" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_margin="20dp"
+            android:layout_weight="1"
+            android:gravity="center_vertical"
+            android:orientation="vertical">
+
+            <EditText
+                android:id="@+id/et_playername"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:autofillHints="name"
+                android:hint="@string/enter_name"
+                android:imeOptions="actionDone"
+                android:inputType="textPersonName|textCapWords"
+                android:singleLine="true"
+                android:textSize="20sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_margin="20dp"
+            android:layout_weight="6"
+            android:gravity="center_vertical"
+            android:orientation="vertical">
+
+            <TextView
+                style="@style/GameHeadline"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/avatar_colour" />
+
+            <RadioGroup
+                android:id="@+id/rg_avatar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <RadioButton
+                    android:id="@+id/rb_grey"
+                    style="@style/AvatarOption"
+                    android:tag="GREY"
+                    android:text="@string/avatar_grey" />
+
+                <RadioButton
+                    android:id="@+id/rb_blue"
+                    style="@style/AvatarOption"
+                    android:tag="BLUE"
+                    android:text="@string/avatar_blue" />
+
+                <RadioButton
+                    android:id="@+id/rb_orange"
+                    style="@style/AvatarOption"
+                    android:tag="ORANGE"
+                    android:text="@string/avatar_orange" />
+
+                <RadioButton
+                    android:id="@+id/rb_green"
+                    style="@style/AvatarOption"
+                    android:tag="GREEN"
+                    android:text="@string/avatar_green" />
+
+                <RadioButton
+                    android:id="@+id/rb_purple"
+                    style="@style/AvatarOption"
+                    android:tag="PURPLE"
+                    android:text="@string/avatar_purple" />
+
+                <RadioButton
+                    android:id="@+id/rb_pink"
+                    style="@style/AvatarOption"
+                    android:tag="PINK"
+                    android:text="@string/avatar_pink" />
+            </RadioGroup>
+
+            <TextView
+                android:id="@+id/tv_avatar_error"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:accessibilityLiveRegion="polite"
+                android:text="@string/avatar_required"
+                android:textColor="@color/form_error"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="2"
+            android:padding="20dp">
+
+            <Button
+                android:id="@+id/btn_submit"
+                style="@style/GameButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="@string/submit"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+</ScrollView>

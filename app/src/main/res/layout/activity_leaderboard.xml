@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    android:orientation="vertical">
+
+    <ImageView style="@style/GameWordmark" />
+
+    <TextView
+        style="@style/GameHeadline"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:text="@string/leaderboard" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_margin="20dp"
+        android:layout_weight="9"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tv_empty_leaderboard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="@string/no_scores"
+            android:textSize="16sp"
+            android:visibility="gone"
+            tools:visibility="visible" />
+
+        <LinearLayout
+            android:id="@+id/leaderboard_row1"
+            style="@style/LeaderboardRow">
+
+            <ImageView
+                android:id="@+id/iv_leaderboard_avatar1"
+                style="@style/LeaderboardAvatar" />
+
+            <TextView
+                android:id="@+id/tv_leaderboard_name1"
+                style="@style/LeaderboardName" />
+
+            <TextView
+                android:id="@+id/tv_leaderboard_score1"
+                style="@style/LeaderboardScore" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/leaderboard_row2"
+            style="@style/LeaderboardRow">
+
+            <ImageView
+                android:id="@+id/iv_leaderboard_avatar2"
+                style="@style/LeaderboardAvatar" />
+
+            <TextView
+                android:id="@+id/tv_leaderboard_name2"
+                style="@style/LeaderboardName" />
+
+            <TextView
+                android:id="@+id/tv_leaderboard_score2"
+                style="@style/LeaderboardScore" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/leaderboard_row3"
+            style="@style/LeaderboardRow">
+
+            <ImageView
+                android:id="@+id/iv_leaderboard_avatar3"
+                style="@style/LeaderboardAvatar" />
+
+            <TextView
+                android:id="@+id/tv_leaderboard_name3"
+                style="@style/LeaderboardName" />
+
+            <TextView
+                android:id="@+id/tv_leaderboard_score3"
+                style="@style/LeaderboardScore" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/leaderboard_row4"
+            style="@style/LeaderboardRow">
+
+            <ImageView
+                android:id="@+id/iv_leaderboard_avatar4"
+                style="@style/LeaderboardAvatar" />
+
+            <TextView
+                android:id="@+id/tv_leaderboard_name4"
+                style="@style/LeaderboardName" />
+
+            <TextView
+                android:id="@+id/tv_leaderboard_score4"
+                style="@style/LeaderboardScore" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/leaderboard_row5"
+            style="@style/LeaderboardRow">
+
+            <ImageView
+                android:id="@+id/iv_leaderboard_avatar5"
+                style="@style/LeaderboardAvatar" />
+
+            <TextView
+                android:id="@+id/tv_leaderboard_name5"
+                style="@style/LeaderboardName" />
+
+            <TextView
+                android:id="@+id/tv_leaderboard_score5"
+                style="@style/LeaderboardScore" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
