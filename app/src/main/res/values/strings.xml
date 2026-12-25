@@ -5,6 +5,7 @@
     <string name="leaderboard">Leaderboard</string>
     <string name="timer_value">Time: %1$d</string>
     <string name="score_value">Score: %1$d</string>
+    <string name="mole_hole">Mole hole</string>
     <string name="empty_hole">Empty hole %1$d</string>
     <string name="mole_in_hole">Mole in hole %1$d</string>
     <string name="enter_name">Enter name</string>

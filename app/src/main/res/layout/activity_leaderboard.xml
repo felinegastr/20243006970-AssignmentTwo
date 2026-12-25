@@ -3,10 +3,11 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@android:color/white"
     android:orientation="vertical">
 
-    <ImageView style="@style/GameWordmark" />
+    <ImageView
+        style="@style/GameWordmark"
+        android:contentDescription="@string/app_name" />
 
     <TextView
         style="@style/GameHeadline"
@@ -39,7 +40,8 @@
 
             <ImageView
                 android:id="@+id/iv_leaderboard_avatar1"
-                style="@style/LeaderboardAvatar" />
+                style="@style/LeaderboardAvatar"
+                android:contentDescription="@null" />
 
             <TextView
                 android:id="@+id/tv_leaderboard_name1"
@@ -56,7 +58,8 @@
 
             <ImageView
                 android:id="@+id/iv_leaderboard_avatar2"
-                style="@style/LeaderboardAvatar" />
+                style="@style/LeaderboardAvatar"
+                android:contentDescription="@null" />
 
             <TextView
                 android:id="@+id/tv_leaderboard_name2"
@@ -73,7 +76,8 @@
 
             <ImageView
                 android:id="@+id/iv_leaderboard_avatar3"
-                style="@style/LeaderboardAvatar" />
+                style="@style/LeaderboardAvatar"
+                android:contentDescription="@null" />
 
             <TextView
                 android:id="@+id/tv_leaderboard_name3"
@@ -90,7 +94,8 @@
 
             <ImageView
                 android:id="@+id/iv_leaderboard_avatar4"
-                style="@style/LeaderboardAvatar" />
+                style="@style/LeaderboardAvatar"
+                android:contentDescription="@null" />
 
             <TextView
                 android:id="@+id/tv_leaderboard_name4"
@@ -107,7 +112,8 @@
 
             <ImageView
                 android:id="@+id/iv_leaderboard_avatar5"
-                style="@style/LeaderboardAvatar" />
+                style="@style/LeaderboardAvatar"
+                android:contentDescription="@null" />
 
             <TextView
                 android:id="@+id/tv_leaderboard_name5"

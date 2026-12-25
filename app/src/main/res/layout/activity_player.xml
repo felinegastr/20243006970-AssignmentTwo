@@ -4,7 +4,6 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@android:color/white"
     android:fillViewport="true">
 
     <LinearLayout
@@ -13,7 +12,9 @@
         android:focusableInTouchMode="true"
         android:orientation="vertical">
 
-        <ImageView style="@style/GameWordmark" />
+        <ImageView
+            style="@style/GameWordmark"
+            android:contentDescription="@string/app_name" />
 
         <TextView
             android:id="@+id/tv_playerscore"

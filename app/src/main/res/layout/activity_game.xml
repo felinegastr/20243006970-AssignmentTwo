@@ -3,7 +3,6 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@android:color/white"
     android:orientation="vertical">
 
     <LinearLayout
@@ -14,6 +13,7 @@
 
         <ImageView
             style="@style/GameWordmark"
+            android:contentDescription="@string/app_name"
             android:layout_weight="3"
             android:paddingTop="20dp" />
 
@@ -39,15 +39,18 @@
 
         <ImageView
             android:id="@+id/iv_without_mole_01"
-            style="@style/MoleHole" />
+            style="@style/MoleHole"
+            android:contentDescription="@string/mole_hole" />
 
         <ImageView
             android:id="@+id/iv_without_mole_02"
-            style="@style/MoleHole" />
+            style="@style/MoleHole"
+            android:contentDescription="@string/mole_hole" />
 
         <ImageView
             android:id="@+id/iv_without_mole_03"
-            style="@style/MoleHole" />
+            style="@style/MoleHole"
+            android:contentDescription="@string/mole_hole" />
     </LinearLayout>
 
     <LinearLayout
@@ -55,15 +58,18 @@
 
         <ImageView
             android:id="@+id/iv_without_mole_04"
-            style="@style/MoleHole" />
+            style="@style/MoleHole"
+            android:contentDescription="@string/mole_hole" />
 
         <ImageView
             android:id="@+id/iv_without_mole_05"
-            style="@style/MoleHole" />
+            style="@style/MoleHole"
+            android:contentDescription="@string/mole_hole" />
 
         <ImageView
             android:id="@+id/iv_without_mole_06"
-            style="@style/MoleHole" />
+            style="@style/MoleHole"
+            android:contentDescription="@string/mole_hole" />
     </LinearLayout>
 
     <LinearLayout
@@ -71,14 +77,17 @@
 
         <ImageView
             android:id="@+id/iv_without_mole_07"
-            style="@style/MoleHole" />
+            style="@style/MoleHole"
+            android:contentDescription="@string/mole_hole" />
 
         <ImageView
             android:id="@+id/iv_without_mole_08"
-            style="@style/MoleHole" />
+            style="@style/MoleHole"
+            android:contentDescription="@string/mole_hole" />
 
         <ImageView
             android:id="@+id/iv_without_mole_09"
-            style="@style/MoleHole" />
+            style="@style/MoleHole"
+            android:contentDescription="@string/mole_hole" />
     </LinearLayout>
 </LinearLayout>
