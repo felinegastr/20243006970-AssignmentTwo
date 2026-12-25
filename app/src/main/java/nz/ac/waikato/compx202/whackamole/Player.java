@@ -47,6 +47,10 @@ public class Player {
         return playerScore;
     }
 
+    AvatarColour getAvatarColour() {
+        return avatarColour;
+    }
+
     public String getAvatarDescription(Context context) {
         return context.getString(R.string.avatar_description, context.getString(avatarColour.labelId));
     }
