@@ -26,4 +26,38 @@
         <item name="android:textColor">@color/purple</item>
         <item name="android:textSize">24sp</item>
     </style>
+    <style name="GameWordmark">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">0dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:contentDescription">@string/app_name</item>
+        <item name="android:scaleType">centerInside</item>
+        <item name="android:src">@drawable/img_wakamole_text</item>
+    </style>
+
+    <style name="GameCounter">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="MoleRow">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">0dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:baselineAligned">false</item>
+    </style>
+
+    <style name="MoleHole">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:padding">2dp</item>
+        <item name="android:scaleType">centerInside</item>
+        <item name="android:src">@drawable/img_without_mole</item>
+    </style>
 </resources>

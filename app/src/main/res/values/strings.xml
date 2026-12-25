@@ -3,4 +3,8 @@
     <string name="app_name">Whack-a-Mole</string>
     <string name="play_game">Play Game</string>
     <string name="leaderboard">Leaderboard</string>
+    <string name="timer_value">Time: %1$d</string>
+    <string name="score_value">Score: %1$d</string>
+    <string name="empty_hole">Empty hole %1$d</string>
+    <string name="mole_in_hole">Mole in hole %1$d</string>
 </resources>
